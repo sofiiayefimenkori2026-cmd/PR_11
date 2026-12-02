@@ -1,0 +1,14 @@
+# Compiled binaries
+Lab_11_1_C
+Lab_11_1_CPP
+PR_11.1_C/Lab_11_1_C
+PR_11.1_CPP/Lab_11_1_CPP
+tests/UnitTest_11_1_C
+tests/UnitTest_11_1_CPP
+*.dSYM/
+*.o
+*.out
+
+# macOS & Office temporary files
+.DS_Store
+~$*.docx
